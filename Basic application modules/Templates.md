@@ -16,7 +16,7 @@ $this->renderTemplate('default', 'index'); # renders template default with view 
 ```
 
 ### Placing dynamic view content inside templates
-When passing a view as the second parameter of `$this->renderTemplate()` function, from the template file you can retrieve this its content dynamically by using `$this->content`.
+When passing a view as the second parameter of `$this->renderTemplate()` function, from the template file you can retrieve this its content dynamically by using `echo $this->content`.
 
 _Example_\
 **controller**
@@ -71,3 +71,5 @@ $this->renderTemplate('default', 'index', ['name' => 'Glowie']);
     </body>
 </html>
 ```
+
+You can also pass parameters in `$this->view` object (see [[Views|Views]]).

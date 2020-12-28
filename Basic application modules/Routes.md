@@ -3,17 +3,21 @@ A route defines how your application will handle what the user types into the UR
 All your application route configuration is stored in `app/config/Routes.php`.
 
 ### Declaring routes
-You can declare all your application routes into the `$glowieRoutes['routes']` setting. The URL must be especified as the key, and its configuration as an array with the following properties:
+You can declare all your application routes into the `$glowieRoutes['routes']` setting. The URI must be especified as the key (what the user types into the URL - relative to the app folder), and its configuration as an array with the following properties:
 
 **controller**\
-The application controller that this route will instantiate. Must be a valid controller under `app/controllers`. You don't need to use "controller" in the name (eg: for `BlogController`, use only `blog`). 
+The application controller that this route will instantiate. Must be an existing controller in `app/controllers`. You don't need to use "controller" in the name (eg: for `BlogController`, use only `blog`). 
 
-If no controller is specified, `main` will be used by default (this means `MainController`).
+For better reading, you can use dashes to separate words in the controller name (eg: for `MyAppController`, you can use `my-app`).
+
+If no controller is specified, `main` will be used by default.
 
 **action**\
-The action that this route will instantiate. Must be a valid action under the specified controller. You don't need to use "action" in the name (eg: for `newAction()` use only `new`). 
+The action that this route will instantiate. Must be a valid action in the specified controller. You don't need to use "action" in the name (eg: for `newAction()` use only `new`).
 
-If no action is specified, `index` will be used by default (this means `indexAction()`).
+For better reading, you can use dashes to separate words in the action name (eg: for `myAppAction()`, you can use `my-app`).
+
+If no action is specified, `index` will be used by default.
 
 _Example_
 ```php
@@ -62,16 +66,16 @@ $glowieRoutes['routes'] = [
 ];
 ```
 
-You can retrieve this parameters from the controller by using `$this->params['parameter_name']`.
+You can retrieve this parameters from the controller by using `$this->params->param_name`.
 
 _Example_
 ```php
-$category = $this->params['category'];
-$id = $this->params['id'];
+$category = $this->params->category;
+$id = $this->params->id;
 ```
 
 ### Auto routing
-Glowie has the capability of parsing routes automatically if no route for the requested URL was specified.
+Glowie has the capability of parsing routes automatically if no route for the requested URI was specified.
 
 In order to enable auto routing, in `app/config/Routes.php` you must set:
 
@@ -88,11 +92,11 @@ _Example_
 
 - User types in `myappurl.com/about/contact`. Glowie will call `AboutController` with `contactAction()`.
 
-- User types in `myappurl.com/products/list/123/abc`. Glowie will call `ProductsController` with `listAction()` and the remaining parameters will be stored inside `$this->params` array (split by slashes).
+- User types in `myappurl.com/products/list/123/abc`. Glowie will call `ProductsController` with `listAction()` and the remaining parameters will be stored inside `$this->params` as a URI segment (split by slashes).
 
 ```php
-echo $this->params[0]; # returns 123
-echo $this->params[1]; # returns abc
+echo $this->params->segment1; # returns 123
+echo $this->params->segment2; # returns abc
 ```
 
 If a corresponding controller or action is not found, Glowie will respond with a 404 HTTP response code.

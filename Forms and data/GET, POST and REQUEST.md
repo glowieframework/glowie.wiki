@@ -4,7 +4,7 @@ You can handle parameters from any kind of request directly from a controller, w
 - `$this->post` - POST parameters.
 - `$this->request` - REQUEST parameters (both GET and POST).
 
-Every property returns an associative array with all fields keys and values received by the request.
+Every property returns an object with each property being a request key.
 
 _Example_\
 **form view**
@@ -19,10 +19,7 @@ _Example_\
 **FormController**
 ```php
 public function sendAction(){
-    $data = $this->post; # returns:
-    # [
-    #   'user' => 'glowie',
-    #   'password' => '123'
-    # ]
+    $user = $this->post->user; # returns 'glowie'
+    $password = $this->post->password; # returns '123'
 }
 ```

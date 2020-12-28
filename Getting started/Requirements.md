@@ -1,4 +1,3 @@
-### Minimum requirements
 In order to run Glowie you will need a web server that meets the following requirements:
 
 - PHP version 5.5.12 or higher (this will not be supported soon, so PHP 7 is highly recommended)

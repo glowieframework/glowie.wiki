@@ -27,7 +27,7 @@ All your application views and templates.
 The `library` folder stores everything related to the system core of your application. The folders within this folder are:
 
 **core**\
-Glowie core system. _Do not edit anything in this folder!_
+Glowie core system. Do not edit anything in this folder!
 
 **plugins**\
-Application third-party plugins are stored here (see [[Plugins|Plugins]].
+Application third-party plugins are stored here (see [[Plugins|Plugins]]).
