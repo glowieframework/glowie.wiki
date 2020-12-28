@@ -9,4 +9,4 @@ If you are planning to work with databases, you will also need:
 - MySQL 5.6.17 or higher
 
 ### Testing locally
-We recommend using [WampServer 3](https://wampserver.com/en) or [XAMPP](https://www.apachefriends.org) to run Glowie locally on your computer.
+We recommend using [XAMPP](https://www.apachefriends.org) (multiplatform) or [WampServer 3](https://wampserver.com/en) (Windows only) to run Glowie locally on your computer.

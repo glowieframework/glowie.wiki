@@ -22,9 +22,10 @@ Let's begin!
 ### Forms and data
 - [[GET, POST and REQUEST|GET, POST and REQUEST]]
 - [[Data validation|Data validation]]
+- [[Session|Session]]
 - [[Working with databases|Working with databases]]
 - [[Models|Models]]
-- [[Mastering Kraken|Mastering Kraken]]
+- [[Kraken|Kraken]]
 
 ### Extra
 - [[Util|Util]]

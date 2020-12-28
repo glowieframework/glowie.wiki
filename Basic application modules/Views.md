@@ -31,7 +31,7 @@ _Example_\
 ```php
 $this->renderView('index', ['name' => 'Glowie']);
 ```
-**view**
+**index view**
 ```html
 <h2>Hello, <?php echo $name; ?>!</h2>
 <!-- This will print "Hello, Glowie!" -->

@@ -1,4 +1,4 @@
-A route defines how your application will handle what the user types into the URL.
+A route defines how your application will handle what the user types into the URL and take the correct action from there.
 
 All your application route configuration is stored in `app/config/Routes.php`.
 
