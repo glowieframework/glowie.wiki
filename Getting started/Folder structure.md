@@ -14,6 +14,9 @@ Your application environment and routing configuration files (see [[App configur
 **controllers**\
 Application controllers.
 
+**languages**\
+Application localisation configs.
+
 **models**\
 Application database models.
 

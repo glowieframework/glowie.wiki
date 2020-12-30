@@ -29,6 +29,7 @@ Let's begin!
 
 ### Extra
 - [[File uploads|File uploads]]
+- [[Localisation|Localisation]]
 - [[Util|Util]]
 - [[Objectify|Objectify]]
 - [[Plugins|Plugins]]

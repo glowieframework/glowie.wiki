@@ -22,8 +22,8 @@ You must set the name of your controller followed by "Controller" at the end. In
 
 **Note:** controller names SHOULD NOT include:
 - accents
-- dashes or underscores
-- characters that are not letters or numbers
+- dashes
+- characters that are not letters, numbers or underscores
 
 And for convention, every word in a controller name must be capitalized.
 
