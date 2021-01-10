@@ -8,12 +8,11 @@ In order to create an action inside a controller, you must create a new public f
 _Example_
 ```php
 <?php
-    use Glowie\Controller;
 
-    class NameController extends Controller{
+    class NameController extends BaseController{
 
        public function indexAction(){
-           // action methods goes here
+           // index action methods goes here
        }
 
        public function otherAction(){
@@ -32,7 +31,26 @@ _Example_
 
 And for convention, every word in an action name must be capitalized, except for the first word.
 
-### Default action
-Every controller can have an optional `defaultAction()` method. If this method exists, it will be called before any other actions from the same controller are instantiated. 
+### init()
+Every controller (except `BaseController`) can have an optional `init()` method. If this method exists, it will be called before any other actions from the same controller are instantiated. 
 
 This way you create common functions that will be propagated to the whole controller before anything happens.
+
+_Example_
+```php
+<?php
+
+    class NameController extends BaseController{
+
+       public function init(){
+           // init methods goes here
+       }
+
+       public function indexAction(){
+           // init() will be called before this method is triggered
+       }
+
+    }
+
+?>
+```

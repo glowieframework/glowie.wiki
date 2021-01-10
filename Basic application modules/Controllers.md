@@ -7,9 +7,8 @@ This is the default snippet for a controller file:
 
 ```php
 <?php
-    use Glowie\Controller;
 
-    class NameController extends Controller{
+    class NameController extends BaseController{
 
        // Controller actions here
 
@@ -30,3 +29,8 @@ And for convention, every word in a controller name must be capitalized.
 _Example:_ for creating a `Hello world` controller, the name must be `HelloWorldController`.
 
 Next step is create some actions for your controller, see [[Actions|Actions]] for more info.
+
+### BaseController
+`BaseController` is a default controller located in the controllers folder who is extended by every other controller of your application.
+
+This means you can create any methods and properties in this controller and they can be reused from any other controller or view. This is useful when creating global functions/properties that need to be accessed from your whole application, removing the need of rewriting code.
