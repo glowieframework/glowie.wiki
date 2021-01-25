@@ -1,4 +1,4 @@
-A Glowie application is bundled with two main folders: `app` and `library` along with a main `.htaccess` Apache configuration file in the root directory.
+A Glowie application is bundled with two main folders: `app` and `library` along with a main `.htaccess` Apache configuration file and a sample `.gitignore` in the root directory. You only need to point your server to this root directory and Glowie will do the rest for you.
 
 Here you will understand what every folder means and how your application is organized.
 
@@ -15,7 +15,7 @@ Your application environment and routing configuration files (see [[App configur
 Application controllers.
 
 **languages**\
-Application localisation configs.
+Application internationalization configs.
 
 **models**\
 Application database models.

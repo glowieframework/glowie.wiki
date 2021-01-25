@@ -3,7 +3,7 @@ A route defines how your application will handle what the user types into the UR
 All your application route configuration is stored in `app/config/Routes.php`.
 
 ### Declaring routes
-You can declare all your application routes into the `$glowieRoutes['routes']` setting. The URI must be especified as the key (what the user types into the URL - relative to the app folder), and its configuration as an array with the following properties:
+You can declare all your application routes into the `$glowieRoutes['routes']` setting array. The URI must be especified as the key (what the user types into the URL - relative to the app folder), and its configuration as an array with the following properties:
 
 **controller**\
 The application controller that this route will instantiate. Must be an existing controller in `app/controllers`. You don't need to use "controller" in the name (eg: for `BlogController`, use only `blog`). 
@@ -21,7 +21,7 @@ If no action is specified, `index` will be used by default.
 
 _Example_
 ```php
-$glowieRoutes['routes'] = [
+$glowieRoutes['routes'] = array(
     # myappurl.com
     '/' => [
         'controller' => 'main',
@@ -39,7 +39,7 @@ $glowieRoutes['routes'] = [
         'controller' => 'blog',
         'action' => 'new'
     ]
-];
+);
 ```
 
 If the specified `controller` or `action` is not found, Glowie will trigger an error.
@@ -51,7 +51,7 @@ If your route needs to get a dynamic parameter with a friendly URL (like an ID, 
 
 _Example_
 ```php
-$glowieRoutes['routes'] = [
+$glowieRoutes['routes'] = array(
     # myappurl.com/blog/(post id)
     'blog/:id' => [
         'controller' => 'blog',
@@ -63,15 +63,15 @@ $glowieRoutes['routes'] = [
         'controller' => 'products',
         'action' => 'category'
     ]
-];
+);
 ```
 
-You can retrieve this parameters from the controller by using `$this->params->param_name`.
+You can retrieve this parameters from the controller by using `$this->params->param_name`. Parameter names should follow PHP class property naming conventions.
 
 _Example_
 ```php
-$category = $this->params->category;
-$id = $this->params->id;
+$category = $this->params->category; # returns the category name typed in the URL
+$id = $this->params->id; # returns the ID typed in the URL
 ```
 
 ### Auto routing
@@ -80,7 +80,7 @@ Glowie has the capability of parsing routes automatically if no route for the re
 In order to enable auto routing, in `app/config/Routes.php` you must set:
 
 ```php
-$glowieRoutes['autoRouting'] = true;
+$glowieRoutes['auto_routing'] = true;
 ```
 
 In auto routing the routes will be parsed in the following way: `(controller)/(action)/(parameters)`.
@@ -106,12 +106,12 @@ If you just want to simply redirect a route to an URL, you don't need to write a
 
 _Example_
 ```php
-$glowieRoutes['routes'] = [
+$glowieRoutes['routes'] = array(
     # myappurl.com/blog
     'blog' => [
         'redirect' => 'https://myappblog.wordpress.com'
     ]
-];
+);
 ```
 
 **Note:** `redirect` has higher privileges over `controller` and `action` configuration. If this config is specified, it will be the priority for the route.

@@ -1,3 +1,2 @@
-You literally just need to clone Glowie repository into your server. That's all.
-
-`git clone https://github.com/glowieframework/glowie.git`
+You can download Glowie on our [releases page](https://github.com/glowieframework/glowie/releases).\
+After downloading the latest release, you'll only need to extract the _zip_ file into your web server. That's all.

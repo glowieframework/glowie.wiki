@@ -1,7 +1,7 @@
-A template is a way to render views dynamically into a predefined file. When using a template you can create a single file with all common parts of code from your application views (like headers, footers, meta tags, scripts, etc) and just change the content inside of it, making your application views easier to mantain.
+A template is a way to render views dynamically into a predefined file. When using a template you can create a single file with all common parts of code from your application views (like headers, footers, meta tags, scripts, etc) and just change the content inside of it, making your application layout easier to mantain.
 
 ### Template files location
-All your aplication templates must be stored into `app/views/templates` folder. Template files must end with PHP extension.
+All your aplication templates must be stored into `app/views/templates` folder. Template files must end with **.phtml** extension.
 
 You can also store templates inside subfolders for better organization. Just remember to include the folder name as well while rendering a template file (see next).
 
@@ -12,11 +12,11 @@ Optionally, you can set a view to render dynamically inside this template, you j
 
 _Example_
 ```php
-$this->renderTemplate('default', 'index'); # renders template default with view index
+$this->renderTemplate('default', 'index'); # renders template 'default' with view 'index'
 ```
 
 ### Placing dynamic view content inside templates
-When passing a view as the second parameter of `$this->renderTemplate()` function, from the template file you can retrieve this its content dynamically by using `echo $this->content`.
+When passing a view as the second parameter of `$this->renderTemplate()` function, from the template file you can retrieve its content dynamically by using `$this->content`.
 
 _Example_\
 **controller**
@@ -72,4 +72,4 @@ $this->renderTemplate('default', 'index', ['name' => 'Glowie']);
 </html>
 ```
 
-You can also pass parameters in `$this->view` object (see [[Views|Views]]).
+You can also pass parameters to the template file by using `$this->view` object (see [[Views|Views]]).

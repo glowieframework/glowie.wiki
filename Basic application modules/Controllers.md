@@ -31,6 +31,6 @@ _Example:_ for creating a `Hello world` controller, the name must be `HelloWorld
 Next step is create some actions for your controller, see [[Actions|Actions]] for more info.
 
 ### BaseController
-`BaseController` is a default controller located in the controllers folder who is extended by every other controller of your application.
+`BaseController` is a default controller located in the controllers folder (`app/controllers/Base.php`) who is extended by every other controller of your application.
 
 This means you can create any methods and properties in this controller and they can be reused from any other controller or view. This is useful when creating global functions/properties that need to be accessed from your whole application, removing the need of rewriting code.

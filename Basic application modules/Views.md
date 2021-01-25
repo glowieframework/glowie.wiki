@@ -5,7 +5,7 @@ A view can be a whole page or fragment of page. This is useful to show common pa
 In Glowie, views must be loaded from a controller or from another view.
 
 ### View files location
-All your aplication views must be stored into `app/views` folder. View files must end with PHP extension.
+All your aplication views must be stored into `app/views` folder. View files must end with **.phtml** extension.
 
 You can also store views inside subfolders for better organization. Just remember to include the folder name as well while rendering a view file (see next).
 
@@ -16,7 +16,7 @@ To render a view from a controller or from another view, simply use the function
 
 _Example_
 ```php
-$this->renderView('index');
+$this->renderView('index'); # renders app/views/index.phtml file
 ```
 
 ### Rendering a view file with parameters

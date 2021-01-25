@@ -6,7 +6,6 @@ Let's begin!
 ----
 ### **NOTE:** Glowie and its documentation are currently a work in progress. Final version will be released soon.
 ---
-<br>
 
 ### Getting started
 - [[Requirements|Requirements]]
@@ -38,11 +37,3 @@ Let's begin!
 - [[Objectify|Objectify]]
 - [[Plugins|Plugins]]
 - [[Mail|Mail]]
-
-<!-- ### Tutorial: Creating my first app
-- [[My first app: Introduction||My first app: Introduction]]
-- [[My first app: Setting up environment||My first app: Setting up environment]]
-- [[My first app: Database setup||My first app: Database setup]]
-- [[My first app: Setting routes||My first app: Setting routes]]
-- [[My first app: Creating the main controller||My first app: Creating the main controller]]
-- [[My first app: Database modeling||My first app: Database modeling]] -->
